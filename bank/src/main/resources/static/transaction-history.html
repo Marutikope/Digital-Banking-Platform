@@ -1,0 +1,89 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction History</title>
+</head>
+
+<body>
+
+    <h1>Transaction History</h1>
+
+    <button onclick="loadTransactions()">Refresh</button>
+
+    <br><br>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Transaction Reference</th>
+                <th>Type</th>
+                <th>Amount</th>
+                <th>Balance After</th>
+                <th>Status</th>
+                <th>Description</th>
+                <th>Date & Time</th>
+                <th>Account Number</th>
+            </tr>
+        </thead>
+
+        <tbody id="transactionTableBody">
+        </tbody>
+    </table>
+
+    <p id="message"></p>
+
+    <script src="js/transaction-history.js"></script>
+
+</body>
+
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction History</title>
+    <link rel="stylesheet" href="/css/transaction.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Transaction History</h1>
+
+        <button onclick="loadTransactions()">Refresh Transactions</button>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Transaction Reference</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Balance After</th>
+                        <th>Status</th>
+                        <th>Description</th>
+                        <th>Date & Time</th>
+                        <th>Account Number</th>
+                    </tr>
+                </thead>
+                <tbody id="transactionTableBody"></tbody>
+            </table>
+        </div>
+
+        <p id="message"></p>
+
+        <a href="/banking-home.html">Back to Dashboard</a>
+    </div>
+
+    <script src="/js/transaction-history.js"></script>
+</body>
+</html>
+
+

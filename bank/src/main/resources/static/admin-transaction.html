@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin - Transaction Management</title>
+</head>
+
+<body>
+
+    <h1>Transaction Management</h1>
+
+    <button onclick="loadTransactions()">
+        Refresh Transactions
+    </button>
+
+    <br><br>
+
+    <h3>Filter Transactions</h3>
+
+    <label>Account ID:</label>
+    <input type="number" id="accountId">
+
+    <br><br>
+
+    <label>From:</label>
+    <input type="datetime-local" id="fromDate">
+
+    <br><br>
+
+    <label>To:</label>
+    <input type="datetime-local" id="toDate">
+
+    <br><br>
+
+    <button onclick="filterTransactions()">
+        Apply Filter
+    </button>
+
+    <button onclick="loadTransactions()">
+        Show All
+    </button>
+
+    <br><br>
+
+    <table border="1">
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Transaction Reference</th>
+                <th>Account</th>
+                <th>Type</th>
+                <th>Amount</th>
+                <th>Balance After</th>
+                <th>Status</th>
+                <th>Description</th>
+                <th>Created At</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="transactionTableBody">
+        </tbody>
+
+    </table>
+
+    <script src="/js/admin-transaction.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,135 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Bank Login</title>
+</head>
+
+<body>
+
+    <h1>Online Banking System</h1>
+
+    <h2>Login</h2>
+
+    <form id="loginForm">
+
+        <label>Email:</label>
+        <input type="email" id="email" required>
+
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" id="password" required>
+
+        <br><br>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <p>
+        Don't have an account?
+        <a href="customer-registration.html">Register</a>
+    </p>
+
+    <script src="/js/login.js"></script>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Login | Online Banking System</title>
+
+    <link rel="stylesheet" href="/css/login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="welcome-section">
+            <div class="bank-logo">₹</div>
+
+            <h1>Online Banking</h1>
+
+            <p class="welcome-text">
+                Secure, simple, and convenient banking.
+                Manage your money anytime, anywhere.
+            </p>
+
+            <div class="security-note">
+                ✓ Your banking security matters to us.
+            </div>
+        </div>
+
+        <div class="login-section">
+
+            <div class="login-heading">
+                <p class="small-heading">WELCOME BACK</p>
+
+                <h2>Login to your account</h2>
+
+                <p class="subtitle">
+                    Enter your details to access your account.
+                </p>
+            </div>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+
+                <button type="submit" id="loginButton">
+                    Login to Account
+                </button>
+
+            </form>
+
+            <p id="message" role="status" aria-live="polite"></p>
+
+            <div class="register-link">
+                Don't have an account?
+                <a href="customer-registration.html">Register Now</a>
+            </div>
+
+            <p class="footer-text">
+                © 2026 Online Banking System
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="/js/login.js"></script>
+
+</body>
+</html>

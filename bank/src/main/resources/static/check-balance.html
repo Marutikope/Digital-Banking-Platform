@@ -1,0 +1,71 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Balance</title>
+</head>
+<body>
+
+    <h1>Check Balance</h1>
+
+    <p id="balance">Loading...</p>
+
+    <p id="message"></p>
+
+    <script src="js/check-balance.js"></script>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Balance</title>
+    <link rel="stylesheet" href="/css/check-balance.css">
+</head>
+<body>
+
+    <div class="app">
+        <header>
+            <a href="/banking-home.html" class="back">←</a>
+            <h2>Check Balance</h2>
+            <div class="bank-icon">₹</div>
+        </header>
+
+        <div class="balance-card">
+            <div class="wallet-icon">₹</div>
+            <p>Available Balance</p>
+            <h1 id="balance">Loading...</h1>
+            <span class="account-label">Your bank account balance</span>
+        </div>
+
+        <div class="status-card">
+            <div class="check-icon">✓</div>
+            <div>
+                <h3>Account Balance</h3>
+                <p id="message">Fetching your latest balance...</p>
+            </div>
+        </div>
+
+        <div class="illustration">
+            <div class="phone">
+                <div class="phone-circle">₹</div>
+                <span>Secure Banking</span>
+            </div>
+            <div class="coins">
+                <div class="coin">₹</div>
+                <div class="coin small">₹</div>
+            </div>
+        </div>
+
+        <a href="/banking-home.html" class="home-button">Back to Home</a>
+
+        <p class="footer">Secure • Simple • Digital Banking</p>
+    </div>
+
+    <script src="/js/check-balance.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beneficiary Management</title>
+</head>
+<body>
+
+    <h1>Beneficiary Management</h1>
+
+    <h2>Add Beneficiary</h2>
+
+    <form id="beneficiaryForm">
+
+        <label>Name:</label>
+        <input type="text" id="name" required>
+        <br><br>
+
+        <label>Account Number:</label>
+        <input type="text" id="accountNumber" required>
+        <br><br>
+
+        <label>Bank Name:</label>
+        <input type="text" id="bankName" required>
+        <br><br>
+
+        <label>IFSC Code:</label>
+        <input type="text" id="ifscCode" required>
+        <br><br>
+
+        <button type="submit">Add Beneficiary</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <hr>
+
+    <h2>My Beneficiaries</h2>
+
+    <button onclick="loadBeneficiaries()">Refresh</button>
+
+    <br><br>
+
+    <table border="1">
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Account Number</th>
+                <th>Bank Name</th>
+                <th>IFSC Code</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="beneficiaryTableBody"></tbody>
+
+    </table>
+
+    <script src="js/beneficiary.js"></script>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beneficiary Management</title>
+    <link rel="stylesheet" href="/css/beneficiary.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Beneficiary Management</h1>
+
+        <section class="form-section">
+            <h2>Add Beneficiary</h2>
+
+            <form id="beneficiaryForm">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter beneficiary name" required>
+
+                <label for="accountNumber">Account Number</label>
+                <input type="text" id="accountNumber" placeholder="Enter account number" required>
+
+                <label for="bankName">Bank Name</label>
+                <input type="text" id="bankName" placeholder="Enter bank name" required>
+
+                <label for="ifscCode">IFSC Code</label>
+                <input type="text" id="ifscCode" placeholder="Enter IFSC code" required>
+
+                <button type="submit">Add Beneficiary</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="list-section">
+            <div class="list-header">
+                <h2>My Beneficiaries</h2>
+                <button type="button" onclick="loadBeneficiaries()">Refresh</button>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Account Number</th>
+                            <th>Bank Name</th>
+                            <th>IFSC Code</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="beneficiaryTableBody"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <a href="/banking-home.html" class="back-link">← Back to Dashboard</a>
+    </div>
+
+    <script src="/js/beneficiary.js"></script>
+</body>
+</html>

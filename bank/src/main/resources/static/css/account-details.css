@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 35px 20px;
+    background: linear-gradient(135deg, #fff4e8, #ffebe5);
+    color: #453027;
+}
+
+.details-container {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.bank-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    border-radius: 18px;
+    background: #ffe0c2;
+    color: #c45a22;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.page-header h1 {
+    color: #9b421e;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: #91786b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.details-card {
+    background: #fff;
+    border: 1px solid #f3dfd1;
+    border-radius: 15px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 25px rgba(126, 65, 30, 0.07);
+}
+
+.details-card h2 {
+    font-size: 20px;
+    margin-bottom: 22px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #f4e8df;
+}
+
+.bank-card h2 {
+    color: #c45a22;
+}
+
+.customer-card h2 {
+    color: #b34d67;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.detail-item {
+    min-width: 0;
+    padding: 17px;
+    border-radius: 10px;
+    background: #fff8f3;
+    border: 1px solid #f7e9df;
+}
+
+.detail-label {
+    display: block;
+    margin-bottom: 9px;
+    color: #92786a;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+}
+
+.detail-item strong {
+    display: block;
+    color: #49372d;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+    min-height: 18px;
+}
+
+.detail-item .balance {
+    color: #18845b;
+    font-size: 20px;
+}
+
+.detail-item .status {
+    color: #c45a22;
+}
+
+.back-link {
+    display: inline-block;
+    margin: 5px 0 20px;
+    padding: 13px 20px;
+    border-radius: 8px;
+    background: #c45a22;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.back-link:hover {
+    background: #9b421e;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 25px 14px;
+    }
+
+    .page-header h1 {
+        font-size: 25px;
+    }
+
+    .details-card {
+        padding: 20px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Statement</title>
+    <link rel="stylesheet" href="/css/account-statement.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <a href="/banking-home.html" class="back-link">←</a>
+            <div>
+                <h1>Account Statement</h1>
+                <p>Track your money, your way.</p>
+            </div>
+        </header>
+
+        <section class="filter-card">
+            <h2>Select Date Range</h2>
+
+            <form>
+                <div class="date-fields">
+                    <div>
+                        <label for="fromDate">From Date</label>
+                        <input type="date" id="fromDate" name="fromDate">
+                    </div>
+
+                    <div>
+                        <label for="toDate">To Date</label>
+                        <input type="date" id="toDate" name="toDate">
+                    </div>
+                </div>
+
+                <button type="button" id="viewStatementBtn">View Statement</button>
+            </form>
+
+            <div id="message"></div>
+        </section>
+
+        <section class="statement-card">
+            <div class="statement-heading">
+                <div>
+                    <h2>Transaction Statement</h2>
+                    <p>Your account activity</p>
+                </div>
+                <div class="statement-icon">₹</div>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Transaction Type</th>
+                            <th>Debit</th>
+                            <th>Credit</th>
+                            <th>Balance</th>
+                            <th>Transaction Reference</th>
+                        </tr>
+                    </thead>
+                    <tbody id="statementTableBody">
+                        <tr id="noDataRow">
+                            <td colspan="6">
+                                Select a date range and click View Statement
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <p class="footer">Secure Digital Banking</p>
+    </div>
+
+    <script src="/js/account-statement.js"></script>
+</body>
+</html>

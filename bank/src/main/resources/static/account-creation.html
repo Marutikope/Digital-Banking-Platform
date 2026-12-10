@@ -1,0 +1,92 @@
+<!-- <!DOCTYPE html>
+<html>
+    <head>
+        <title>Create Bank Account</title>
+    </head>
+    <body>
+        <h1>Create Bank Account</h1>
+        <form id="accountForm">
+            <label for="accountType">Account Type:</label>
+            
+            <select id="accountType">
+                <option value="Savings">Savings</option>
+                <option value="Current">Current</option>
+            </select>
+            
+            <br><br>
+
+            <label for="bank Name">Bank Name:</label>
+            
+            <select id="bankName">
+                <option value="Bank of India">Bank of India</option>
+                <option value="State Bank of India">State Bank of India</option>
+                <option value="HDFC Bank">HDFC Bank</option>
+                <option value="ICICI Bank">ICICI Bank</option>
+                <option value="Axis Bank">Axis Bank</option>
+                <option value="Punjab National Bank">Punjab National Bank</option>
+                <option value="Bank of Baroda">Bank of Baroda</option>
+            </select>
+
+                  <br><br>
+            <label for="Initial Balance">Initial Balance</label>
+            <input type="number" id="balance" name="balance" min="0" required>
+
+            <button type="submit">Create Account</button>
+            <br><br>
+        </form>
+        <script src="/js/account-creation.js"></script>
+    </body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Bank Account</title>
+    <link rel="stylesheet" href="/css/account-creation.css">
+</head>
+<body>
+    <div class="account-container">
+        <div class="page-header">
+            <div class="bank-icon">₹</div>
+            <h1>Create Bank Account</h1>
+            <p>Choose your account details to get started.</p>
+        </div>
+
+        <form id="accountForm">
+            <div class="form-group">
+                <label for="accountType">Account Type</label>
+                <select id="accountType" name="accountType" required>
+                    <option value="Savings">Savings</option>
+                    <option value="Current">Current</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="bankName">Bank Name</label>
+                <select id="bankName" name="bankName" required>
+                    <option value="Bank of India">Bank of India</option>
+                    <option value="State Bank of India">State Bank of India</option>
+                    <option value="HDFC Bank">HDFC Bank</option>
+                    <option value="ICICI Bank">ICICI Bank</option>
+                    <option value="Axis Bank">Axis Bank</option>
+                    <option value="Punjab National Bank">Punjab National Bank</option>
+                    <option value="Bank of Baroda">Bank of Baroda</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="balance">Initial Balance (₹)</label>
+                <input type="number" id="balance" name="balance" min="0" step="0.01" placeholder="Enter initial balance" required>
+            </div>
+
+            <button type="submit">Create Account</button>
+        </form>
+
+        <a class="back-link" href="/banking-home.html">← Back to Dashboard</a>
+    </div>
+
+    <script src="/js/account-creation.js"></script>
+</body>
+</html>

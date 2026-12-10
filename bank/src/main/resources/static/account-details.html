@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Details</title>
+    <link rel="stylesheet" href="/css/account-details.css">
+</head>
+<body>
+    <div class="details-container">
+        <header class="page-header">
+            <div class="bank-icon">₹</div>
+            <h1>Account Details</h1>
+            <p>View your bank account and customer information.</p>
+        </header>
+
+        <section class="details-card bank-card">
+            <h2>Bank Account Information</h2>
+
+            <div class="details-grid">
+                <div class="detail-item">
+                    <span class="detail-label">Account Number</span>
+                    <strong id="accountNumber"></strong>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Account Type</span>
+                    <strong id="accountType"></strong>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Bank Name</span>
+                    <strong id="bankName"></strong>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Balance</span>
+                    <strong id="balance" class="balance"></strong>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Status</span>
+                    <strong id="status" class="status"></strong>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Created Date</span>
+                    <strong id="createdAt"></strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="details-card customer-card">
+            <h2>Customer Information</h2>
+
+            <div class="details-grid">
+                <div class="detail-item">
+                    <span class="detail-label">Customer ID</span>
+                    <strong id="customerId"></strong>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">First Name</span>
+                    <strong id="firstName"></strong>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Last Name</span>
+                    <strong id="lastName"></strong>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Email</span>
+                    <strong id="email"></strong>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Phone</span>
+                    <strong id="phone"></strong>
+                </div>
+            </div>
+        </section>
+
+        <a href="/banking-home.html" class="back-link">← Back to Dashboard</a>
+    </div>
+
+    <script src="/js/account-details.js"></script>
+</body>
+</html>
